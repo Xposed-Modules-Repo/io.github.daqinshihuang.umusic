@@ -1,6 +1,6 @@
 # U音助手
 
-当前版本 **1.1.0**，内部版本码 24。同步上游 U 音 1.12 的元宝入口注册与 hostdb 修复，补全 QQ 音乐 21.0.6.8 的随包映射。以 [TanCan1998/umusic](https://github.com/TanCan1998/umusic) 为骨架完成独立发行，并融合 [xiangfa-test/QMHelper](https://github.com/xiangfa-test/QMHelper) 的稳定功能。
+当前版本 **1.1.1**，内部版本码 25。修复 QQ 音乐 21.0.5.8 / 21.0.6.8 上设置入口不显示的问题。以 [TanCan1998/umusic](https://github.com/TanCan1998/umusic) 为骨架完成独立发行，并融合 [xiangfa-test/QMHelper](https://github.com/xiangfa-test/QMHelper) 的稳定功能。
 
 QQ 音乐净化模块，使用现代 libxposed API 102。入口为「我的」→ 右上角更多 →「U音助手设置」。
 

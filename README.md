@@ -1,6 +1,6 @@
 # U音助手
 
-当前版本 **1.1.2**，内部版本码 26。修复设置入口安装失败后不再重试的问题，并统一开关默认值与诊断记录。以 [TanCan1998/umusic](https://github.com/TanCan1998/umusic) 为骨架完成独立发行，并融合 [xiangfa-test/QMHelper](https://github.com/xiangfa-test/QMHelper) 的稳定功能。
+当前版本 **1.2.0**，内部版本码 27。同步上游 U 音 1.13 的宿主适配与功能改动，新增评论区广告屏蔽、搜索快捷入口与热词开关，以及播放页分享引导、音乐宠物、直播引导和更多页小红点开关。以 [TanCan1998/umusic](https://github.com/TanCan1998/umusic) 为骨架完成独立发行，并融合 [xiangfa-test/QMHelper](https://github.com/xiangfa-test/QMHelper) 的稳定功能。
 
 QQ 音乐净化模块，使用现代 libxposed API 102。入口为「我的」→ 右上角更多 →「U音助手设置」。
 
